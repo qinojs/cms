@@ -15,7 +15,7 @@ Qino CMS combines direct inline editing with a compact, modular architecture. Co
 
 [Qino CMS product information](https://schwups.ch/qino) is available in German.
 
-[Try the live Qino CMS demo](https://demo.qino.schwups.ch/).
+[Try the live Qino CMS demo](https://demo.qino.schwups.ch/). The sample site is available in English and German. Follow the [English walkthrough](https://demo.qino.schwups.ch/en/service/try-it) to try inline editing, work with pages, or explore the sample shop and course bookings. Use sample data: changes are visible to other visitors and reset overnight.
 
 Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with the Qino framework as the `/cms` subpath of [`qinojs` on npm](https://www.npmjs.com/package/qinojs) and [`@qino/qino` on JSR](https://jsr.io/@qino/qino).
 
@@ -25,9 +25,9 @@ Use [the Qino CMS starter](https://github.com/qinojs/qino/tree/main/module/start
 
 Once the server is running, open [http://localhost:8080/](http://localhost:8080/) for the sample site or [http://localhost:8080/login](http://localhost:8080/login) for the editor sign-in. On the first run, the starter creates a local superuser. Follow the starter guide to sign in and switch on editing.
 
-## Repository status
+## Source code
 
-This repository is currently a placeholder. The CMS source still lives alongside the Qino core in the [qinojs/qino](https://github.com/qinojs/qino) repository.
+This repository is the entry point for Qino CMS. Its implementation lives in [`module/cms`](https://github.com/qinojs/qino/tree/main/module/cms) in the main Qino repository.
 
 ## License
 
