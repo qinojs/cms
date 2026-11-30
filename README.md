@@ -23,7 +23,7 @@ Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with
 
 ## Quick start
 
-Use [the Qino CMS starter](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) to create a working site in an empty project directory. The CMS runs from the main Qino repository. Start with the Bun setup in that guide.
+Use [the Qino CMS starter](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) to create a working site in an empty project directory. The CMS runs from the main Qino repository. The starter documents setup with Bun, [running the same setup with Node.js 26](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-node), and [a Deno setup](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-deno).
 
 Once the server is running, open [http://localhost:8080/](http://localhost:8080/) for the sample site or [http://localhost:8080/login](http://localhost:8080/login) for the editor sign-in. On the first run, the starter creates a local superuser. Follow the starter guide to sign in and switch on editing.
 
