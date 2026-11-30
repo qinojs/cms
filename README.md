@@ -17,7 +17,7 @@ Qino CMS combines direct inline editing with a compact, modular architecture. Co
 
 Try the live demo with the [English walkthrough](https://demo.qino.schwups.ch/en/service/try-it) or the [German walkthrough](https://demo.qino.schwups.ch/de/service/ausprobieren). You can create pages, edit content in place, check roles and permissions, or try the sample checkout and course booking. Use sample data. The demo resets overnight, and its built-in AI assistant is disabled.
 
-[Share your demo feedback](https://github.com/qinojs/cms/issues/1). Tell us which workflow you tried, where you hesitated, and what you expected to happen next.
+[Share your demo feedback on GitHub](https://github.com/qinojs/cms/issues/1) or [email schwups](mailto:hallo@schwups.ch?subject=Qino%20CMS%20demo%20feedback) if you prefer to reply privately or don't have a GitHub account. Tell us which workflow you tried, where you hesitated, and what you expected to happen next.
 
 Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with the Qino framework as the `/cms` subpath of [`qinojs` on npm](https://www.npmjs.com/package/qinojs) and [`@qino/qino` on JSR](https://jsr.io/@qino/qino).
 
