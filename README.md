@@ -25,6 +25,8 @@ In the live demo, create a sample page, edit text in place and reload the page. 
 
 Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with the Qino framework as the `/cms` subpath of [`qinojs` on npm](https://www.npmjs.com/package/qinojs) and [`@qino/qino` on JSR](https://jsr.io/@qino/qino).
 
+[Compare the editing workflow with Webflow CMS and Payload](docs/cms-editing-workflows.md).
+
 ## Quick start
 
 Use [the Qino CMS starter](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) to create a working site in an empty project directory. The CMS runs from the main Qino repository. The starter documents setup with Bun, [running the same setup with Node.js 26](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-node), and [a Deno setup](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-deno).
