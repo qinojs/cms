@@ -15,6 +15,8 @@ Qino CMS combines direct inline editing with a compact, modular architecture. Co
 
 ## About Qino CMS
 
+[![Qino CMS editing a sample site in place, with the editor toolbar on the right](https://devhunt-images.b-cdn.net/1795792746204-prsrls-qino-cms-live-editor.jpg?width=1200)](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback)
+
 [Qino CMS product information](https://schwups.ch/qino) is available in German.
 
 In the live demo, create a sample page, edit text in place and reload the page. Can you find your edit in the history? You can also check roles and permissions or try the sample checkout and course booking. Use sample data. The demo resets overnight, and its built-in AI assistant is disabled.
