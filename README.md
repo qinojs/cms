@@ -2,6 +2,8 @@
 
 **A TypeScript CMS for editing websites in place.**
 
+[Try the live demo in English](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Demo auf Deutsch](https://demo.qino.schwups.ch/de/service/ausprobieren?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Share demo feedback](https://github.com/qinojs/cms/issues/1)
+
 Qino CMS combines direct inline editing with a compact, modular architecture. Content editors get a natural editing experience, while developers keep full control over layouts, content types, permissions, and integrations.
 
 - Inline editing directly on the website
@@ -15,7 +17,7 @@ Qino CMS combines direct inline editing with a compact, modular architecture. Co
 
 [Qino CMS product information](https://schwups.ch/qino) is available in German.
 
-Try the live demo with the [English walkthrough](https://demo.qino.schwups.ch/en/service/try-it) or the [German walkthrough](https://demo.qino.schwups.ch/de/service/ausprobieren). You can create pages, edit content in place, check roles and permissions, or try the sample checkout and course booking. Use sample data. The demo resets overnight, and its built-in AI assistant is disabled.
+In the live demo, create a sample page, edit text in place and reload the page. Can you find your edit in the history? You can also check roles and permissions or try the sample checkout and course booking. Use sample data. The demo resets overnight, and its built-in AI assistant is disabled.
 
 [Share your demo feedback on GitHub](https://github.com/qinojs/cms/issues/1) or [email schwups](mailto:hallo@schwups.ch?subject=Qino%20CMS%20demo%20feedback) if you prefer to reply privately or don't have a GitHub account. Tell us which workflow you tried, where you hesitated, and what you expected to happen next.
 
