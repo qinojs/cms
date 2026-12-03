@@ -29,4 +29,4 @@ In the Qino demo, sign in as an editor, make a sample page, change one text bloc
 - [Qino CMS starter and runtimes](https://github.com/qinojs/qino/tree/main/module/starter.cms)
 - [Webflow content editing](https://help.webflow.com/hc/en-us/articles/33961251014931-Edit-site-content-as-a-content-editor) and [Webflow code export](https://help.webflow.com/hc/en-us/articles/33961386739347-How-do-I-export-my-Webflow-site-code)
 - [Payload Admin Panel](https://payloadcms.com/docs/admin/overview) and [Payload Live Preview](https://payloadcms.com/docs/live-preview/overview)
-- [ApostropheCMS permissions and publishing workflow](https://apostrophecms.com/docs/guide/permissions-and-workflow.html), [document versions](https://apostrophecms.com/docs/guide/document-versions.html) and [project requirements](https://github.com/apostrophecms/apostrophe#prerequisites)
+- [ApostropheCMS permissions and publishing workflow](https://apostrophecms.com/docs/guide/permissions-and-workflow.html), [document versions](https://apostrophecms.com/docs/guide/document-versions.html) and [project requirements](https://github.com/apostrophecms/apostrophe)
