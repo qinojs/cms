@@ -1,15 +1,15 @@
 # Qino CMS
 
-**A TypeScript CMS for editing websites in place.**
+**A modular TypeScript CMS for editing websites in place.**
 
 [Try the live demo in English](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Demo auf Deutsch](https://demo.qino.schwups.ch/de/service/ausprobieren?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Share demo feedback](https://github.com/qinojs/cms/issues/1)
 
-Qino CMS combines direct inline editing with a compact, modular architecture. Content editors get a natural editing experience, while developers keep full control over layouts, content types, permissions, and integrations.
+Run Qino CMS on Bun, Node.js, or Deno with SQLite, MariaDB, or PostgreSQL. Editors can change content directly on the page. Developers can extend layouts, content types, permissions, and integrations.
 
-- Inline editing directly on the website
+- Inline editing and version history
 - Extensible content, layout, backend, and integration modules
 - Built-in authentication and WebAuthn support
-- Analytics and MCP integration
+- Built-in AI assistant, analytics, and MCP integration
 - TypeScript, ESM, and Web-standard APIs
 - Powered by the lightweight [Qino application core](https://github.com/qinojs/qino)
 
@@ -25,7 +25,7 @@ In the live demo, create a sample page, edit text in place and reload the page. 
 
 Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with the Qino framework as the `/cms` subpath of [`qinojs` on npm](https://www.npmjs.com/package/qinojs) and [`@qino/qino` on JSR](https://jsr.io/@qino/qino).
 
-[Compare the editing workflow with Webflow CMS and Payload](docs/cms-editing-workflows.md).
+[Compare the editing workflows in Qino CMS, Webflow CMS, Payload, and ApostropheCMS](docs/cms-editing-workflows.md).
 
 ## Quick start
 
