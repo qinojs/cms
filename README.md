@@ -25,7 +25,7 @@ In the live demo, create a sample page, edit text in place and reload the page. 
 
 Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with the Qino framework as the `/cms` subpath of [`qinojs` on npm](https://www.npmjs.com/package/qinojs) and [`@qino/qino` on JSR](https://jsr.io/@qino/qino).
 
-[Compare the editing workflows in Qino CMS, Webflow CMS, Payload, and ApostropheCMS](docs/cms-editing-workflows.md).
+[Compare how five CMSs save and publish an edit](docs/cms-editing-workflows.md).
 
 ## Quick start
 
