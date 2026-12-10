@@ -35,6 +35,8 @@ Use [the Qino CMS starter](https://github.com/qinojs/qino/tree/main/module/start
 
 Once the server is running, open [http://localhost:8080/](http://localhost:8080/) for the sample site or [http://localhost:8080/login](http://localhost:8080/login) for the editor sign-in. On the first run, the starter creates a local superuser. Follow the starter guide to sign in and switch on editing.
 
+The starter uses SQLite by default. To use an existing database server, pass its connection URL as [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). The Bun starter was verified with [MariaDB 11.8 and PostgreSQL 16](https://github.com/qinojs/qino/tree/60b2ba3d1ca3c0573c49af71ff7644fbd6e9365d/module/starter.cms): it initialized an empty database and served the starter home and sign-in pages on both.
+
 ## Source code
 
 This repository is the entry point for Qino CMS. Its implementation lives in [`module/cms`](https://github.com/qinojs/qino/tree/main/module/cms) in the main Qino repository.
