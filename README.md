@@ -15,7 +15,7 @@ Run Qino CMS on Bun, Node.js, or Deno with SQLite, MariaDB, or PostgreSQL. Edito
 
 ## About Qino CMS
 
-[![Qino CMS editing a sample site in place, with the editor toolbar on the right](https://devhunt-images.b-cdn.net/1795792746204-prsrls-qino-cms-live-editor.jpg?width=1200)](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback)
+[![Qino CMS editing a sample site in place, with the editor toolbar on the right](docs/images/qino-cms-live-editor.jpg)](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback)
 
 [Qino CMS product information](https://schwups.ch/qino) is available in German.
 
