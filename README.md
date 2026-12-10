@@ -21,7 +21,7 @@ Run Qino CMS on Bun, Node.js, or Deno with SQLite, MariaDB, or PostgreSQL. Edito
 
 In the live demo, create a sample page, edit text in place and reload the page. Can you find your edit in the history? You can also check roles and permissions or try the sample checkout and course booking. Use sample data. The demo resets overnight, and its built-in AI assistant is disabled.
 
-[Share your demo feedback on GitHub](https://github.com/qinojs/cms/issues/1) or [email schwups](mailto:hallo@schwups.ch?subject=Qino%20CMS%20demo%20feedback) if you prefer to reply privately or don't have a GitHub account. Tell us which workflow you tried, where you hesitated, and what you expected to happen next.
+Send feedback from the demo without signing in ([English](https://demo.qino.schwups.ch/en/your-idea?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Deutsch](https://demo.qino.schwups.ch/de/ihre-idee?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback)). You can also [comment on GitHub](https://github.com/qinojs/cms/issues/1) or [email schwups privately](mailto:hallo@schwups.ch?subject=Qino%20CMS%20demo%20feedback). Tell us which workflow you tried, where you hesitated, and what you expected to happen next.
 
 Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with the Qino framework as the `/cms` subpath of [`qinojs` on npm](https://www.npmjs.com/package/qinojs) and [`@qino/qino` on JSR](https://jsr.io/@qino/qino).
 
