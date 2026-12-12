@@ -29,13 +29,23 @@ Qino CMS is developed by [schwups GmbH](https://schwups.ch/). The CMS ships with
 
 ## Quick start
 
-The published Deno starter on JSR 0.7.8 currently fails during initialization. For a local trial, use the Bun or Node.js steps below, or follow the [Deno starter issue](https://github.com/qinojs/qino/issues/351) for updates.
+In an empty folder, run `bun add qinojs` and create `server.ts`:
 
-Use [the Qino CMS starter](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) to create a working site in an empty project directory. The CMS runs from the main Qino repository. The starter documents setup with Bun, [running the same setup with Node.js 26](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-node), and [a Deno setup](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-deno).
+```ts
+import { App, sys } from "qinojs";
 
-Once the server is running, open [http://localhost:8080/](http://localhost:8080/) for the sample site or [http://localhost:8080/login](http://localhost:8080/login) for the editor sign-in. On the first run, the starter creates a local superuser. Follow the starter guide to sign in and switch on editing.
+const app = new App({ dir: import.meta.resolve("./") });
+app.stores.add(import.meta.resolve("./node_modules/qinojs/module/store.json")).add("starter.cms");
+await app.init();
+sys.serve({ port: 8080, hostname: "127.0.0.1" }, app.fetch);
+```
 
-The starter uses SQLite by default. To use an existing database server, pass its connection URL as [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). The Bun starter was verified with [MariaDB 11.8 and PostgreSQL 16](https://github.com/qinojs/qino/tree/60b2ba3d1ca3c0573c49af71ff7644fbd6e9365d/module/starter.cms): it initialized an empty database and served the starter home and sign-in pages on both.
+Run `bun server.ts` and open <http://localhost:8080/login>. Sign in as `su` with the password printed on first start, then turn on editing.
+
+- **Node.js 26:** use `npm install qinojs` and the same file. Start it with `node --import qinojs/node server.ts`.
+- **Deno:** follow the [JSR starter guide](https://github.com/qinojs/qino/tree/main/module/starter.cms#on-deno) with version 0.7.10 or newer. Deno may wait 24 hours before accepting a just-published version.
+
+SQLite is the default. For another database, set [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). See the [starter guide](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) for more details.
 
 ## Source code
 
