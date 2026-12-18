@@ -1,6 +1,8 @@
 # Qino CMS
 
-**A modular TypeScript CMS for editing websites in place.**
+**Qino CMS lets editors and AI agents work on the same website.**
+
+Edit text directly on the page, or connect your own AI assistant through the Model Context Protocol (MCP). The assistant can use only the actions available to the account you connect.
 
 [Try the live demo in English](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Demo auf Deutsch](https://demo.qino.schwups.ch/de/service/ausprobieren?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Share demo feedback](https://github.com/qinojs/cms/issues/1)
 
@@ -13,13 +15,21 @@ Run Qino CMS on Bun, Node.js, or Deno with SQLite, MariaDB, or PostgreSQL. Edito
 - TypeScript, ESM, and Web-standard APIs
 - Powered by the lightweight [Qino application core](https://github.com/qinojs/qino)
 
+## Try Qino CMS with your own AI assistant
+
+[Connect an MCP client to the public demo](https://demo.qino.schwups.ch/en/service/edit-with-ai?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) using the demo editor account. Start with a read-only task.
+
+> Show me the page tree. Where would a visitor find the next coffee course? Do not change anything.
+
+Compare the answer with the navigation on the site. Then try creating a sample page with the assistant and editing it yourself in the browser. Use fictional data only. Other visitors can see your changes, and the demo resets nightly. The built-in AI assistant is disabled on the demo, but you can connect your own client.
+
 ## About Qino CMS
 
 [![Qino CMS editing a sample site in place, with the editor toolbar on the right](docs/images/qino-cms-live-editor.jpg)](https://demo.qino.schwups.ch/en/service/try-it?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback)
 
 [Qino CMS product information](https://schwups.ch/qino) is available in German.
 
-In the live demo, create a sample page, edit text in place and reload the page. Can you find your edit in the history? You can also check roles and permissions or try the sample checkout and course booking. Use sample data. The demo resets overnight, and its built-in AI assistant is disabled.
+In the live demo, create a sample page, edit text in place and reload the page. Can you find your edit in the history? You can also check roles and permissions or try the sample checkout and course booking.
 
 [Comment on GitHub](https://github.com/qinojs/cms/issues/1) or [email schwups privately](mailto:hallo@schwups.ch?subject=Qino%20CMS%20demo%20feedback). You can also leave a short note in the demo without signing in ([English](https://demo.qino.schwups.ch/en/your-idea?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback) · [Deutsch](https://demo.qino.schwups.ch/de/ihre-idee?utm_source=github&utm_medium=repository&utm_campaign=qino_demo_feedback)). Use sample data. Tell us which workflow you tried, where you hesitated, and what you expected to happen next.
 
