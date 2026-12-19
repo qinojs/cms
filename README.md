@@ -57,6 +57,12 @@ Run `bun server.ts` and open <http://localhost:8080/login>. Sign in as `su` with
 
 SQLite is the default. For another database, set [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). See the [starter guide](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) for more details.
 
+## Developer guides
+
+- [Start a CMS site](https://docs.qino.schwups.ch/en/docs/cms-starter/) with Bun, Node.js or Deno.
+- [Build a CMS module](https://docs.qino.schwups.ch/en/docs/cms/) to control how a page renders and how editors change its content.
+- [Connect an MCP client](https://docs.qino.schwups.ch/en/docs/mcp/) and check how permissions apply to the available tools.
+
 ## Source code
 
 This repository is the entry point for Qino CMS. Its implementation lives in [`module/cms`](https://github.com/qinojs/qino/tree/main/module/cms) in the main Qino repository.
