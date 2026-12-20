@@ -57,6 +57,14 @@ Run `bun server.ts` and open <http://localhost:8080/login>. Sign in as `su` with
 
 SQLite is the default. For another database, set [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). See the [starter guide](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) for more details.
 
+## What does the self-hosted starter record?
+
+In Qino 0.8.0, even a signed-out page visit can create a record in the site operator’s database. The [request handler](https://github.com/qinojs/qino/blob/v0.8.0/module/core/lib/ctx/init.ts#L24-L96) sets a first-party client ID cookie (`cid`) with a requested lifetime of five years. The access log links a client and session ID to a timestamp, IP address, browser user agent, requested URL and referrer. It can also contain submitted form data. Only selected fields are masked. Treat the log as potentially identifying.
+
+The access log stays in the configured database. The [starter](https://github.com/qinojs/qino/blob/v0.8.0/module/starter.cms/manifest.json) also includes an [asset proxy](https://github.com/qinojs/qino/blob/v0.8.0/module/uncdn/plugin.ts#L59-L126). When an asset is missing from its cache, the server can contact the external host to fetch it.
+
+Before deploying, use a sample form submission to check what your site stores. Decide who needs access to the records and how long to keep them.
+
 ## Developer guides
 
 - [Start a CMS site](https://docs.qino.schwups.ch/en/docs/cms-starter/) with Bun, Node.js or Deno.
