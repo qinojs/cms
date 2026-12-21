@@ -57,6 +57,16 @@ Run `bun server.ts` and open <http://localhost:8080/login>. Sign in as `su` with
 
 SQLite is the default. For another database, set [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). See the [starter guide](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) for more details.
 
+## Moving from WordPress?
+
+Try a [two-page WordPress XML sample](docs/coffee-workshops.xml) before exporting any client data. The sample includes a parent page, a child page and two Yoast SEO fields.
+
+1. Set up a fresh, private test site with the optional [WordPress modules](https://github.com/qinojs/qino/tree/v0.8.0/wp#usage) (`starter.wp`). The public editing demo is shared. Keep real exports off it.
+2. Open **WordPress Import / Export** in the backend. Choose **Root (Home)** and **EN**, paste the [raw XML](https://raw.githubusercontent.com/qinojs/cms/main/docs/coffee-workshops.xml) into **WXR XML**, leave media downloads off and select **Run Import**.
+3. In the page tree, look for **Latte art** under **Workshops**. Open the child page and check for the 90-minute class. Its SEO title should be **Latte art for beginners** and the description should read **Learn to steam milk and pour a heart.**
+
+This checks content, hierarchy and metadata. WordPress themes and plugins do not run in Qino. Test layouts, form delivery and checkout separately.
+
 ## What does the self-hosted starter record?
 
 In Qino 0.8.0, even a signed-out page visit can create a record in the site operator’s database. The [request handler](https://github.com/qinojs/qino/blob/v0.8.0/module/core/lib/ctx/init.ts#L24-L96) sets a first-party client ID cookie (`cid`) with a requested lifetime of five years. The access log links a client and session ID to a timestamp, IP address, browser user agent, requested URL and referrer. It can also contain submitted form data. Only selected fields are masked. Treat the log as potentially identifying.
