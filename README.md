@@ -57,6 +57,8 @@ Run `bun server.ts` and open <http://localhost:8080/login>. Sign in as `su` with
 
 SQLite is the default. For another database, set [`App({ db })`](https://github.com/qinojs/qino#sqlite-postgresql-or-mysql). See the [starter guide](https://github.com/qinojs/qino/tree/main/module/starter.cms#getting-started) for more details.
 
+Then follow [Your first website](docs/tutorial/README.md), from the empty folder to a layout and a content block of your own.
+
 ## Moving from WordPress?
 
 Try a [two-page WordPress XML sample](docs/coffee-workshops.xml) before exporting any client data. The sample includes a parent page, a child page and two Yoast SEO fields.
@@ -75,8 +77,13 @@ The access log stays in the configured database. The [starter](https://github.co
 
 Before deploying, use a sample form submission to check what your site stores. Decide who needs access to the records and how long to keep them.
 
+## For editors
+
+[Look after your website](docs/editing/README.md), also [in German](docs/editing/README.de.md): texts, pictures, pages and undoing changes.
+
 ## Developer guides
 
+- [Your first website](docs/tutorial/README.md), step by step.
 - [Start a CMS site](https://docs.qino.schwups.ch/en/docs/cms-starter/) with Bun, Node.js or Deno.
 - [Build a CMS module](https://docs.qino.schwups.ch/en/docs/cms/) to control how a page renders and how editors change its content.
 - [Connect an MCP client](https://docs.qino.schwups.ch/en/docs/mcp/) and check how permissions apply to the available tools.
